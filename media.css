@@ -1,0 +1,85 @@
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1d1611;
+    --ink: #f5eecd;
+    --muted: #d3c6a6;
+    --btn: #c5c598;
+    --onbtn: #1d1611;
+    --glass: rgba(101, 77, 62, 0.4);
+    --glass2: rgba(125, 96, 76, 0.55);
+    --tile: rgba(245, 238, 205, 0.07);
+    --brd: rgba(245, 238, 205, 0.2);
+    --shadow: 0 12px 44px rgba(0, 0, 0, 0.45);
+    --o1: #654d3e;
+    --o2: #8d9059;
+    --o3: #b8692a;
+    color-scheme: dark;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (min-width: 1440px) {
+  .wrap {
+    width: min(100% - 3rem, 82rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .frame {
+    animation: bob 8s ease-in-out infinite;
+  }
+  .hero .copy {
+    animation: in 1s both;
+  }
+  .hero .art {
+    animation: in 1s 0.2s both;
+  }
+}
+
+@media (hover: hover) {
+  .verse {
+    transition:
+      background 0.3s,
+      transform 0.3s;
+  }
+  .verse:hover {
+    background: var(--glass2);
+    transform: translateY(-3px);
+  }
+}
+
+@media (min-width: 860px) {
+  .hero {
+    grid-template-columns: 1.15fr 0.85fr;
+    min-height: min(44rem, 80svh);
+  }
+  .bond {
+    grid-template-columns: 5fr 6fr;
+    align-items: stretch;
+  }
+  .photo img {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  body {
+    font-size: 1.1rem;
+  }
+  .logo {
+    font-size: 1.3rem;
+  }
+  .links a {
+    padding: 0 0.6rem;
+    font-size: 1.05rem;
+  }
+  .nav {
+    padding-left: 0.7rem;
+  }
+}

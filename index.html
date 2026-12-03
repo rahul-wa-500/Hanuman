@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Hanuman – the complete Hanuman Chalisa in Devanagari, in a calm, readable glass interface."
+    />
+    <title>Hanuman</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="media.css" />
+    <link rel="icon" type="image/png" href="mace.png" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <nav class="nav glass" aria-label="Main">
+      <a class="logo" href="#home"
+        ><span class="mace" aria-hidden="true"></span>Hanuman</a
+      >
+      <div class="links">
+        <a href="#bhakti">Bhakti</a><a href="#chalisa">Chalisa</a>
+      </div>
+      <button id="theme" type="button" aria-label="Switch theme">☾</button>
+    </nav>
+
+    <header id="home" class="hero wrap">
+      <div class="copy">
+        <h1>
+          <span class="en">Hanuman</span
+          ><span class="hi" lang="hi">हनुमान</span>
+        </h1>
+        <p class="lead" lang="hi">
+          बल बुद्धि विद्या देहु मोहिं,<br />हरहु कलेश विकार॥
+        </p>
+        <p class="tr">
+          Grant me strength, wisdom and knowledge, and carry away my sorrows and
+          flaws.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#chalisa">Read the Chalisa</a
+          ><a class="btn ghost glass" href="#bhakti">Ram and Hanuman</a>
+        </div>
+        <ul class="pills">
+          <li class="glass" lang="hi">४० चौपाई</li>
+          <li class="glass" lang="hi">३ दोहा</li>
+        </ul>
+      </div>
+      <figure class="art">
+        <div class="frame glass">
+          <div class="niche">
+            <img
+              src="hanuman-meditation.webp"
+              alt="Hanuman seated in meditation on a rock, his golden mace over his shoulder"
+              width="736"
+              height="720"
+            />
+          </div>
+        </div>
+        <figcaption class="chip glass" lang="hi">जय हनुमान</figcaption>
+      </figure>
+    </header>
+
+    <section id="bhakti" class="wrap">
+      <div class="head">
+        <h2>Bhakti</h2>
+        <div class="orn">
+          <i></i><span class="mace" aria-hidden="true"></span><i></i>
+        </div>
+      </div>
+      <div class="bond">
+        <figure class="photo glass">
+          <img
+            src="ram-hanuman.webp"
+            alt="Ram and Hanuman in a close embrace"
+            loading="lazy"
+          />
+        </figure>
+        <div class="quote glass">
+          <h3>All of his strength comes from serving Ram.</h3>
+          <p class="v" lang="hi">
+            राम रसायन तुम्हरे पासा।<br />सदा रहो रघुपति के दासा॥
+          </p>
+          <p class="tr">
+            You hold the elixir of Ram’s name, and you remain forever the
+            servant of the Lord of the Raghus.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="chalisa" class="wrap">
+      <div class="head">
+        <h2>Hanuman Chalisa</h2>
+        <p class="sub" lang="hi">श्री हनुमान चालीसा</p>
+        <div class="orn">
+          <i></i><span class="mace" aria-hidden="true"></span><i></i>
+        </div>
+        <div class="tools glass" role="group" aria-label="Text size">
+          <button type="button" data-s="-1" aria-label="Smaller text">A−</button
+          ><button type="button" data-s="1" aria-label="Larger text">A+</button>
+        </div>
+      </div>
+      <div class="verses glass" lang="hi">
+        <article class="verse doha">
+          <span class="n">दोहा</span>
+          <p>
+            श्री गुरु चरण सरोज रज, निज मनु मुकुरु सुधारि,<br />बरनऊँ रघुवर बिमल
+            जसु, जो दायकु फल चारि॥
+          </p>
+        </article>
+        <article class="verse doha">
+          <span class="n">दोहा</span>
+          <p>
+            बुद्धिहीन तनु जानिके, सुमिरो पवन कुमार।<br />बल बुद्धि विद्या देहु
+            मोहिं, हरहु कलेश विकार॥
+          </p>
+        </article>
+        <article class="verse">
+          <span class="n">१</span>
+          <p>जय हनुमान ज्ञान गुन सागर।<br />जय कपीस तिहुं लोक उजागर॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२</span>
+          <p>रामदूत अतुलित बल धामा।<br />अंजनि पुत्र पवनसुत नामा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३</span>
+          <p>महाबीर बिक्रम बजरंगी।<br />कुमति निवार सुमति के संगी॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">४</span>
+          <p>कंचन बरन बिराज सुबेसा।<br />कानन कुंडल कुंचित केसा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">५</span>
+          <p>हाथ बज्र औ ध्वजा बिराजै।<br />काँधे मूँज जनेऊ साजै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">६</span>
+          <p>शंकर सुवन केसरी नंदन।<br />तेज प्रताप महा जग वंदन॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">७</span>
+          <p>विद्यावान गुनी अति चातुर।<br />राम काज करिबे को आतुर॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">८</span>
+          <p>प्रभु चरित्र सुनिबे को रसिया।<br />राम लखन सीता मन बसिया॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">९</span>
+          <p>सूक्ष्म रूप धरि सियहिं दिखावा।<br />बिकट रूप धरि लंक जरावा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१०</span>
+          <p>भीम रूप धरि असुर संहारे।<br />रामचन्द्र के काज संवारे॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">११</span>
+          <p>लाय संजीवन लखन जियाये।<br />श्रीरघुबीर हरषि उर लाये॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१२</span>
+          <p>रघुपति कीन्ही बहुत बड़ाई।<br />तुम मम प्रिय भरतहि सम भाई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१३</span>
+          <p>सहस बदन तुम्हरो जस गावैं।<br />अस कहि श्रीपति कंठ लगावैं॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१४</span>
+          <p>सनकादिक ब्रह्मादि मुनीसा।<br />नारद सारद सहित अहीसा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१५</span>
+          <p>जम कुबेर दिगपाल जहाँ ते।<br />कवि कोविद कहि सके कहाँ ते॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१६</span>
+          <p>तुम उपकार सुग्रीवहि कीन्हा।<br />राम मिलाय राजपद दीन्हा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१७</span>
+          <p>तुम्हरो मंत्र बिभीषन माना।<br />लंकेश्वर भए सब जग जाना॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१८</span>
+          <p>जुग सहस्त्र जोजन पर भानू।<br />लील्यो ताहि मधुर फल जानू॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">१९</span>
+          <p>प्रभु मुद्रिका मेलि मुख माहीं।<br />जलधि लांघि गये अचरज नाहीं॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२०</span>
+          <p>दुर्गम काज जगत के जेते।<br />सुगम अनुग्रह तुम्हरे तेते॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२१</span>
+          <p>राम दुआरे तुम रखवारे।<br />होत न आज्ञा बिनु पैसारे॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२२</span>
+          <p>सब सुख लहै तुम्हारी सरना।<br />तुम रक्षक काहू को डर ना॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२३</span>
+          <p>आपन तेज सम्हारो आपै।<br />तीनों लोक हाँक ते काँपै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२४</span>
+          <p>भूत पिशाच निकट नहिं आवै।<br />महाबीर जब नाम सुनावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२५</span>
+          <p>नासै रोग हरै सब पीरा।<br />जपत निरंतर हनुमत बीरा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२६</span>
+          <p>संकट तें हनुमान छुड़ावै।<br />मन क्रम बचन ध्यान जो लावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२७</span>
+          <p>सब पर राम तपस्वी राजा।<br />तिनके काज सकल तुम साजा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२८</span>
+          <p>और मनोरथ जो कोई लावै।<br />सोइ अमित जीवन फल पावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">२९</span>
+          <p>चारों जुग परताप तुम्हारा।<br />है परसिद्ध जगत उजियारा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३०</span>
+          <p>साधु संत के तुम रखवारे।<br />असुर निकंदन राम दुलारे॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३१</span>
+          <p>अष्ट सिद्धि नौ निधि के दाता।<br />अस बर दीन जानकी माता॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३२</span>
+          <p>राम रसायन तुम्हरे पासा।<br />सदा रहो रघुपति के दासा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३३</span>
+          <p>तुम्हरे भजन राम को पावै।<br />जनम जनम के दुख बिसरावै॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३४</span>
+          <p>अन्त काल रघुबर पुर जाई।<br />जहाँ जन्म हरि-भक्त कहाई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३५</span>
+          <p>और देवता चित्त न धरई।<br />हनुमत सेइ सर्ब सुख करई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३६</span>
+          <p>संकट कटै मिटै सब पीरा।<br />जो सुमिरै हनुमत बलबीरा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३७</span>
+          <p>जय जय जय हनुमान गोसाईं।<br />कृपा करहु गुरुदेव की नाईं॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३८</span>
+          <p>जो सत बार पाठ कर कोई।<br />छूटहि बंदि महा सुख होई॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">३९</span>
+          <p>जो यह पढ़ै हनुमान चालीसा।<br />होय सिद्धि साखी गौरीसा॥</p>
+        </article>
+        <article class="verse">
+          <span class="n">४०</span>
+          <p>तुलसीदास सदा हरि चेरा।<br />कीजै नाथ हृदय महँ डेरा॥</p>
+        </article>
+        <article class="verse doha">
+          <span class="n">दोहा</span>
+          <p>
+            पवनतनय संकट हरन, मंगल मूरति रूप।<br />राम लखन सीता सहित, हृदय बसहु
+            सुर भूप॥
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="foot glass wrap">
+      <span class="mace" aria-hidden="true"></span>
+      <h3>Jai Hanuman</h3>
+      <p>Jai Shree Ram</p>
+    </footer>
+    <a class="top glass" href="#home" aria-label="Back to top"
+      ><span class="mace" aria-hidden="true"></span
+    ></a>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
